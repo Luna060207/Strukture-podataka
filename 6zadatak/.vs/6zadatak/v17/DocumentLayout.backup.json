@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\Desktop\\VJEZBA\\6zadatak\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8591F216-29E7-4533-A777-E99D4B01250D}|6zadatak.vcxproj|C:\\Users\\Korisnik\\Desktop\\VJEZBA\\6zadatak\\sestevjezbe.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8591F216-29E7-4533-A777-E99D4B01250D}|6zadatak.vcxproj|solutionrelative:sestevjezbe.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sestevjezbe.c",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\VJEZBA\\6zadatak\\sestevjezbe.c",
+              "RelativeDocumentMoniker": "sestevjezbe.c",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\VJEZBA\\6zadatak\\sestevjezbe.c",
+              "RelativeToolTip": "sestevjezbe.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-01T19:30:53.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
